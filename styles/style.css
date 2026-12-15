@@ -54,10 +54,6 @@ button {
     cursor: pointer;
 }
 
-html {
-    height: 100%;
-}
-
 body {
     min-block-size: 100dvh;
     font-family: Rubik, sans-serif;
@@ -68,4 +64,131 @@ body {
     display: flex;
     flex-direction: column;
     margin: 0;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip-path: inset(100%);
+    clip: rect(0 0 0 0);
+    overflow: hidden;
+}
+
+.is-hidden {
+    display: none;
+}
+
+.dashboard {
+    width: 100%;
+    max-width: 69.375rem;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    padding: 5rem 1.5rem;
+}
+
+@media (min-width: 48rem) {
+    .dashboard {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 1.75rem 1.875rem;
+    }
+}
+
+.user-profile {
+    width: 100%;
+    color: var(--color-purple-500);
+    background-color: var(--color-navy-900);
+    border-radius: 1.125rem;
+}
+
+@media (min-width: 48rem) {
+    .user-profile {
+        display: flex;
+        flex-direction: column;
+        grid-row: span 2;
+    }
+}
+
+.user-profile__info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    padding: 2rem 1.75rem;
+    color: var(--color-white);
+    background-color: var(--color-purple-600);
+    border-radius: 1.125rem;
+    flex-grow: 1;
+}
+
+@media (min-width: 48rem) {
+    .user-profile__info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.user-profile__avatar {
+    width: 4rem;
+    height: auto;
+    border: 3px solid var(--color-white);
+    border-radius: 50%;
+}
+
+@media (min-width: 48rem) {
+    .user-profile__avatar {
+        width: 4.9rem;
+        margin-block-end: 2.875rem;
+    }
+}
+
+.user-profile__lead {
+    font-size: clamp(0.9375rem, 0.9155rem + 0.0939vw, 1rem);
+    font-weight: 300;
+    color: var(--color-navy-200);
+}
+
+.user-profile__name {
+    font-size: clamp(1.5rem, 1.1479rem + 1.5023vw, 2.5rem);
+    font-weight: 400;
+}
+
+.user-profile__nav {
+    padding: 1.75rem 2.125rem;
+}
+
+.user-profile__menu {
+    display: flex;
+    justify-content: space-between;
+}
+
+@media (min-width: 48rem) {
+    .user-profile__menu {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+}
+
+.user-profile__item {
+    font-size: clamp(1.125rem, 1.1030rem + 0.0939vw, 1.1875rem);
+    font-weight: 400;
+}
+
+.user-profile__btn:hover,
+.user-profile__btn:focus-visible,
+.user-profile__btn:active {
+    cursor: pointer;
+    color: var(--color-white);
+}
+
+.user-profile__btn.is-active {
+    color: var(--color-white);
 }
