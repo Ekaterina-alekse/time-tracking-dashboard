@@ -329,3 +329,27 @@ body {
     font-weight: 400;
     color: var(--color-navy-200);
 }
+
+.attribution {
+    color: var(--color-white);
+    margin: 0 auto;
+    text-align: center;
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.attribution a {
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.attribution a:hover,
+.attribution a:focus,
+.attribution a:focus-visible {
+    color: var(--color-purple-500);
+}
+
+.attribution a:active {
+    color: var(--color-navy-900);
+    opacity: 0.3;
+}
