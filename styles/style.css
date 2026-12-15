@@ -192,3 +192,140 @@ body {
 .user-profile__btn.is-active {
     color: var(--color-white);
 }
+
+.dashboard__card {
+    width: 100%;
+    color: var(--color-white);
+    background-color: var(--color-navy-900);
+    border-radius: 1.125rem;
+}
+
+.tracking-card {
+    width: 100%;
+    padding-block-start: 2.375rem;
+    border-radius: 1.125rem;
+    border-bottom-left-radius: 1.5rem;
+    border-bottom-right-radius: 1.5rem;
+    background-repeat: no-repeat;
+    background-position: right 1.0625rem top -0.625rem;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 48rem) {
+    .tracking-card {
+        padding-block-start: 2.8125rem;
+    }
+}
+
+.tracking-card--work {
+    background-color: var(--color-orange-300);
+    background-image: url("../images/icon-work.svg");
+}
+
+.tracking-card--play {
+    background-color: var(--color-blue-300);
+    background-image: url("../images/icon-play.svg");
+}
+
+.tracking-card--study {
+    background-color: var(--color-pink-400);
+    background-image: url("../images/icon-study.svg");
+}
+
+.tracking-card--exercise {
+    background-color: var(--color-green-400);
+    background-image: url("../images/icon-exercise.svg");
+    background-position: right 1.0625rem top 0;
+}
+
+.tracking-card--social {
+    background-color: var(--color-purple-700);
+    background-image: url("../images/icon-social.svg");
+    background-position: right 0.875rem top -0.9375rem;
+}
+
+.tracking-card--self-care {
+    background-color: var(--color-yellow-300);
+    background-image: url("../images/icon-self-care.svg");
+}
+
+
+.tracking-card__content {
+    flex-grow: 1;
+    padding: 1.75rem 1.5rem;
+    background-color: var(--color-navy-900);
+    border-radius: 1.125rem;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+@media (min-width: 48rem) {
+    .tracking-card__content {
+        padding: 1.875rem 1.875rem 2rem;
+    }
+}
+
+.tracking-card__content:hover {
+    background-color: hsl(235, 46%, 30%);
+}
+
+.tracking-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-block-end: 0.375rem;
+}
+
+@media (min-width: 48rem) {
+    .tracking-card__header {
+        margin-block-end: 1.5rem;
+    }
+}
+
+.tracking-card__title {
+    font-size: clamp(1.125rem, 1.1030rem + 0.0939vw, 1.1875rem);
+    font-weight: 500;
+}
+
+.tracking-card__options-btn {
+    padding: 0.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tracking-card__options-btn svg path {
+    transition: fill 0.2s ease;
+}
+
+.tracking-card__options-btn:hover svg path,
+.tracking-card__options-btn:focus-visible svg path {
+    fill: var(--color-white);
+}
+
+.tracking-card__body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+@media (min-width: 48rem) {
+    .tracking-card__body {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.tracking-card__current-time {
+    font-size: clamp(2rem, 1.4718rem + 2.2535vw, 3.5rem);
+    font-weight: 300;
+    line-height: 1.15;
+}
+
+.tracking-card__previous-time {
+    font-size: clamp(0.9375rem, 0.9155rem + 0.0939vw, 1rem);
+    font-weight: 400;
+    color: var(--color-navy-200);
+}
