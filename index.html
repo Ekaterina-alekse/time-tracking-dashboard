@@ -31,13 +31,14 @@
       <nav class="user-profile__nav" aria-label="Timeframe selection">
         <ul class="user-profile__menu">
           <li class="user-profile__item">
-            <button class="user-profile__btn" type="button">Daily</button>
+            <button class="user-profile__btn" type="button" data-timeframe="daily">Daily</button>
           </li>
           <li class="user-profile__item">
-            <button class="user-profile__btn is-active" type="button">Weekly</button>
+            <button class="user-profile__btn is-active" type="button" data-timeframe="weekly"
+              aria-pressed="true">Weekly</button>
           </li>
           <li class="user-profile__item">
-            <button class="user-profile__btn" type="button">Monthly</button>
+            <button class="user-profile__btn" type="button" data-timeframe="monthly">Monthly</button>
           </li>
         </ul>
       </nav>
@@ -57,12 +58,8 @@
         </div>
 
         <div class="tracking-card__body">
-          <p class="tracking-card__current-time daily is-hidden">5hrs</p>
-          <p class="tracking-card__previous-time daily is-hidden">Last Day - 7hrs</p>
-          <p class="tracking-card__current-time weekly">32hrs</p>
-          <p class="tracking-card__previous-time weekly">Last Week - 36hrs</p>
-          <p class="tracking-card__current-time monthly is-hidden">103hrs</p>
-          <p class="tracking-card__previous-time monthly is-hidden">Last Month - 128hrs</p>
+          <p class="tracking-card__current-time">32hrs</p>
+          <p class="tracking-card__previous-time">Last Week - 36hrs</p>
         </div>
       </div>
     </article>
@@ -80,12 +77,8 @@
           </button>
         </div>
         <div class="tracking-card__body">
-          <p class="tracking-card__current-time daily is-hidden">1hrs</p>
-          <p class="tracking-card__previous-time daily is-hidden">Last Day - 2hrs</p>
-          <p class="tracking-card__current-time weekly">10hrs</p>
-          <p class="tracking-card__previous-time weekly">Last Week - 8hrs</p>
-          <p class="tracking-card__current-time monthly is-hidden">23hrs</p>
-          <p class="tracking-card__previous-time monthly is-hidden">Last Month - 29hrs</p>
+          <p class="tracking-card__current-time">10hrs</p>
+          <p class="tracking-card__previous-time">Last Week - 8hrs</p>
         </div>
       </div>
     </article>
@@ -103,12 +96,8 @@
           </button>
         </div>
         <div class="tracking-card__body">
-          <p class="tracking-card__current-time daily is-hidden">0hrs</p>
-          <p class="tracking-card__previous-time daily is-hidden">Last Day - 1hrs</p>
-          <p class="tracking-card__current-time weekly">4hrs</p>
-          <p class="tracking-card__previous-time weekly">Last Week - 7hrs</p>
-          <p class="tracking-card__current-time monthly is-hidden">13hrs</p>
-          <p class="tracking-card__previous-time monthly is-hidden">Last Month - 19hrs</p>
+          <p class="tracking-card__current-time">4hrs</p>
+          <p class="tracking-card__previous-time">Last Week - 7hrs</p>
         </div>
       </div>
     </article>
@@ -126,12 +115,8 @@
           </button>
         </div>
         <div class="tracking-card__body">
-          <p class="tracking-card__current-time daily is-hidden">1hrs</p>
-          <p class="tracking-card__previous-time daily is-hidden">Last Day - 1hrs</p>
-          <p class="tracking-card__current-time weekly">4hrs</p>
-          <p class="tracking-card__previous-time weekly">Last Week - 5hrs</p>
-          <p class="tracking-card__current-time monthly is-hidden">11hrs</p>
-          <p class="tracking-card__previous-time monthly is-hidden">Last Month - 18hrs</p>
+          <p class="tracking-card__current-time">4hrs</p>
+          <p class="tracking-card__previous-time">Last Week - 5hrs</p>
         </div>
       </div>
     </article>
@@ -149,12 +134,8 @@
           </button>
         </div>
         <div class="tracking-card__body">
-          <p class="tracking-card__current-time daily is-hidden">1hrs</p>
-          <p class="tracking-card__previous-time daily is-hidden">Last Day - 3hrs</p>
-          <p class="tracking-card__current-time weekly">5hrs</p>
-          <p class="tracking-card__previous-time weekly">Last Week - 10hrs</p>
-          <p class="tracking-card__current-time monthly is-hidden">21hrs</p>
-          <p class="tracking-card__previous-time monthly is-hidden">Last Month - 23hrs</p>
+          <p class="tracking-card__current-time">5hrs</p>
+          <p class="tracking-card__previous-time">Last Week - 10hrs</p>
         </div>
       </div>
     </article>
@@ -172,12 +153,8 @@
           </button>
         </div>
         <div class="tracking-card__body">
-          <p class="tracking-card__current-time daily is-hidden">0hrs</p>
-          <p class="tracking-card__previous-time daily is-hidden">Last Day - 1hrs</p>
-          <p class="tracking-card__current-time weekly">2hrs</p>
-          <p class="tracking-card__previous-time weekly">Last Week - 2hrs</p>
-          <p class="tracking-card__current-time monthly is-hidden">7hrs</p>
-          <p class="tracking-card__previous-time monthly is-hidden">Last Month - 11hrs</p>
+          <p class="tracking-card__current-time">2hrs</p>
+          <p class="tracking-card__previous-time">Last Week - 2hrs</p>
         </div>
       </div>
     </article>
@@ -189,6 +166,8 @@
       Coded by <a href="https://github.com/Ekaterina-alekse" target="_blank" rel="noopener noreferrer">Kolbina
         Ekaterina</a>.</p>
   </footer>
+  <script src="js/main.js"></script>
+
 </body>
 
 </html>
