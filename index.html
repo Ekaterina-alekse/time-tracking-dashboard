@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+  <main class="dashboard">
+    <section class="dashboard__profile user-profile">
+      <h1 class="visually-hidden">Time tracking dashboard</h1>
+      <div class="user-profile__info">
+        <img class="user-profile__avatar" src="images/image-jeremy.png" alt="Jeremy Robson's user avatar" width="78"
+          height="78">
+        <p class="user-profile__lead">Report for</p>
+        <h2 class="user-profile__name">Jeremy Robson</h2>
+      </div>
+
+      <nav class="user-profile__nav" aria-label="Timeframe selection">
+        <ul class="user-profile__menu">
+          <li class="user-profile__item">
+            <button class="user-profile__btn" type="button">Daily</button>
+          </li>
+          <li class="user-profile__item">
+            <button class="user-profile__btn" type="button">Weekly</button>
+          </li>
+          <li class="user-profile__item">
+            <button class="user-profile__btn" type="button">Monthly</button>
+          </li>
+        </ul>
+      </nav>
+    </section>
+
+    <article class="dashboard__card tracking-card tracking-card--work">
+      <div class="tracking-card__header">
+        <h3 class="tracking-card__title">Work</h3>
+        <button class="tracking-card__options-btn" type="button" aria-label="Work options">
+          <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.333 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.334 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+              fill="#BBC0FF" fill-rule="evenodd" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="tracking-card__body">
+        <p class="tracking-card__current-time daily is-hidden">5hrs</p>
+        <p class="tracking-card__previous-time daily is-hidden">Last Day - 7hrs</p>
+        <p class="tracking-card__current-time weekly">32hrs</p>
+        <p class="tracking-card__previous-time weekly">Last Week - 36hrs</p>
+        <p class="tracking-card__current-time monthly is-hidden">103hrs</p>
+        <p class="tracking-card__previous-time monthly is-hidden">Last Month - 128hrs</p>
+      </div>
+    </article>
+
+    <article class="dashboard__card tracking-card tracking-card--play">
+      <div class="tracking-card__header">
+        <h3 class="tracking-card__title">Play</h3>
+        <button class="tracking-card__options-btn" type="button" aria-label="Play options">
+          <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.333 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.334 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+              fill="#BBC0FF" fill-rule="evenodd" />
+          </svg>
+        </button>
+      </div>
+      <div class="tracking-card__body">
+        <p class="tracking-card__current-time daily is-hidden">1hrs</p>
+        <p class="tracking-card__previous-time daily is-hidden">Last Day - 2hrs</p>
+        <p class="tracking-card__current-time weekly">10hrs</p>
+        <p class="tracking-card__previous-time weekly">Last Week - 8hrs</p>
+        <p class="tracking-card__current-time monthly is-hidden">23hrs</p>
+        <p class="tracking-card__previous-time monthly is-hidden">Last Month - 29hrs</p>
+      </div>
+    </article>
+
+    <article class="dashboard__card tracking-card tracking-card--study">
+      <div class="tracking-card__header">
+        <h3 class="tracking-card__title">Study</h3>
+        <button class="tracking-card__options-btn" type="button" aria-label="Study options">
+          <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.333 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.334 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+              fill="#BBC0FF" fill-rule="evenodd" />
+          </svg>
+        </button>
+      </div>
+      <div class="tracking-card__body">
+        <p class="tracking-card__current-time daily is-hidden">0hrs</p>
+        <p class="tracking-card__previous-time daily is-hidden">Last Day - 1hrs</p>
+        <p class="tracking-card__current-time weekly">4hrs</p>
+        <p class="tracking-card__previous-time weekly">Last Week - 7hrs</p>
+        <p class="tracking-card__current-time monthly is-hidden">13hrs</p>
+        <p class="tracking-card__previous-time monthly is-hidden">Last Month - 19hrs</p>
+      </div>
+    </article>
+
+    <article class="dashboard__card tracking-card tracking-card--exercise">
+      <div class="tracking-card__header">
+        <h3 class="tracking-card__title">Exercise</h3>
+        <button class="tracking-card__options-btn" type="button" aria-label="Exercise options">
+          <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.333 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.334 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+              fill="#BBC0FF" fill-rule="evenodd" />
+          </svg>
+        </button>
+      </div>
+      <div class="tracking-card__body">
+        <p class="tracking-card__current-time daily is-hidden">1hrs</p>
+        <p class="tracking-card__previous-time daily is-hidden">Last Day - 1hrs</p>
+        <p class="tracking-card__current-time weekly">4hrs</p>
+        <p class="tracking-card__previous-time weekly">Last Week - 5hrs</p>
+        <p class="tracking-card__current-time monthly is-hidden">11hrs</p>
+        <p class="tracking-card__previous-time monthly is-hidden">Last Month - 18hrs</p>
+      </div>
+    </article>
+
+    <article class="dashboard__card tracking-card tracking-card--social">
+      <div class="tracking-card__header">
+        <h3 class="tracking-card__title">Social</h3>
+        <button class="tracking-card__options-btn" type="button" aria-label="Social options">
+          <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.333 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.334 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+              fill="#BBC0FF" fill-rule="evenodd" />
+          </svg>
+        </button>
+      </div>
+      <div class="tracking-card__body">
+        <p class="tracking-card__current-time daily is-hidden">1hrs</p>
+        <p class="tracking-card__previous-time daily is-hidden">Last Day - 3hrs</p>
+        <p class="tracking-card__current-time weekly">5hrs</p>
+        <p class="tracking-card__previous-time weekly">Last Week - 10hrs</p>
+        <p class="tracking-card__current-time monthly is-hidden">21hrs</p>
+        <p class="tracking-card__previous-time monthly is-hidden">Last Month - 23hrs</p>
+      </div>
+    </article>
+
+    <article class="dashboard__card tracking-card tracking-card--self-care">
+      <div class="tracking-card__header">
+        <h3 class="tracking-card__title">Self Care</h3>
+        <button class="tracking-card__options-btn" type="button" aria-label="Self care options">
+          <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.333 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8.334 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+              fill="#BBC0FF" fill-rule="evenodd" />
+          </svg>
+        </button>
+      </div>
+      <div class="tracking-card__body">
+        <p class="tracking-card__current-time daily is-hidden">0hrs</p>
+        <p class="tracking-card__previous-time daily is-hidden">Last Day - 1hrs</p>
+        <p class="tracking-card__current-time weekly">2hrs</p>
+        <p class="tracking-card__previous-time weekly">Last Week - 2hrs</p>
+        <p class="tracking-card__current-time monthly is-hidden">7hrs</p>
+        <p class="tracking-card__previous-time monthly is-hidden">Last Month - 11hrs</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="attribution">
+    <p>Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        rel="noopener noreferrer">Frontend Mentor</a>.
+      Coded by <a href="https://github.com/Ekaterina-alekse" target="_blank" rel="noopener noreferrer">Kolbina
+        Ekaterina</a>.</p>
+  </footer>
+</body>
+
+</html>
