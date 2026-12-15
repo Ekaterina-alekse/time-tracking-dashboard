@@ -2,6 +2,10 @@
 *::before,
 *::after {
     box-sizing: border-box;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
 }
 
 :root {
@@ -16,6 +20,7 @@
     --color-navy-900: hsl(235, 46%, 20%);
     --color-purple-500: hsl(235, 45%, 61%);
     --color-navy-200: hsl(236, 100%, 87%);
+    --color-navy-800: hsl(235, 46%, 30%);
     --color-white: hsl(0, 0%, 100%);
 }
 
@@ -68,9 +73,9 @@ body {
 
 .visually-hidden {
     position: absolute;
-    width: 1px;
-    height: 1px;
-    margin: -1px;
+    width: 0.0625rem;
+    height: 0.0625rem;
+    margin: -0.0625rem;
     border: 0;
     padding: 0;
     white-space: nowrap;
@@ -139,7 +144,7 @@ body {
 .user-profile__avatar {
     width: 4rem;
     height: auto;
-    border: 3px solid var(--color-white);
+    border: 0.1875rem solid var(--color-white);
     border-radius: 50%;
 }
 
@@ -268,7 +273,7 @@ body {
 }
 
 .tracking-card__content:hover {
-    background-color: hsl(235, 46%, 30%);
+    background-color: var(--color-navy-800);
 }
 
 .tracking-card__header {
